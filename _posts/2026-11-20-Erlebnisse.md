@@ -14,7 +14,7 @@ Zum unverminderten Druck von Polizei und Unileitungen gesellen sich nun der Frus
 
 Gerade unter denjenigen Aktivisten, die schon vor den Protesten politisiert waren, hat sich nun die Überzeugung ausgebreitet, dass man als Schüler nichts erreicht und die Politik die Forderungen ignorieren wird, es sei denn, man vollzieht den Schulterschluss mit der Arbeiterklasse. Mit ihrem Hebel, das Land lahmzulegen, hätte man endlich das nötige Gewicht. Allein, die Arbeiter erheben sich höchstens halbherzig, sooft man auch bei den Versammlungen einstimmig für den Dialog mit den Gewerkschaften votiert. Wie weit man bereit ist, sich anzubiedern, überrascht mich dann aber doch.
 
-![Glastür des Atriums mit Aushängen, darunter ein Schild, das das zweiwöchige Bestehen der Besetzung feiert, bevorstehenden Demos, QR-Code zum Programm der Université Populaire, Rauchverbot, Forderungen.](assets/20261119_153454.jpg)
+![Glastür des Atriums mit Aushängen, darunter ein Schild, das das zweiwöchige Bestehen der Besetzung feiert, bevorstehende Demos, QR-Code zum Programm der Université Populaire, Rauchverbot, Forderungen.](assets/20261119_153454.jpg)
 *Am Eingang des besetzten Atriums auf unserem Campus hängen auf zwei Plakaten die uniweiten und die nationalen Forderungen aus.*
 
 > [!details]+ Uniweite Forderungen
@@ -39,14 +39,14 @@ Gerade unter denjenigen Aktivisten, die schon vor den Protesten politisiert ware
 Höhere Renten als oberster Punkt? Anstatt zu thematisieren, ob der Schuldendruck in Frankreich nicht auch eine Generationenfrage ist, schmollt man lieber gemeinsam mit den Gewerkschaften, die 2023 übergangen wurden, als man eine Erhöhung des Rentenalters von 62 auf 64 Jahre beschloss.
 
 > [!details]+ Corvins Meinung, auf Wunsch von Lesern
-> Jetzt wäre *die* Gelegenheit, einmal alles auszudiskutieren. Doch in den Vollversammlungen und Gruppenchats, auf den Insta-Posts und Pappschildern denkt man selten über die Zwischenprüfungen hinaus. Zielscheiben sind die Sorbonne-Präsidentin oder Macron, während echte Systemkritik gleich den ganzen Kapitalismus stürzen muss. Das brutale Vorgehen der Polizei wird zurecht angekreidet, und es irritiert, dass keiner unserer Dozenten dunkelhäutig ist. Nach drei Monaten in Paris bin ich weit davon entfernt, die Fragen der Nation zu lösen, aber manche davon scheint man sich gar nicht erst zu stellen.
+> Jetzt wäre *die* Gelegenheit, einmal alles auszudiskutieren. Doch in den Vollversammlungen und Gruppenchats, auf den Insta-Posts und Pappschildern denkt man selten über die Zwischenprüfungen hinaus. Zielscheiben sind die Sorbonne-Präsidentin oder Macron, während echte Systemkritik gleich den ganzen Kapitalismus stürzen muss. Das brutale Vorgehen der Polizei wird zu Recht angekreidet, und es irritiert, dass keiner unserer Dozenten dunkelhäutig ist. Nach drei Monaten in Paris bin ich weit davon entfernt, die Fragen der Nation zu lösen, aber manche davon scheint man sich gar nicht erst zu stellen.
 > 
 > Das gefürchtete Selektionssystem bedrückt die hiesigen Studenten spürbar, aber kann es überhaupt fair gestaltet werden, oder liegt seine Wurzel nicht vielmehr darin, dass 79% der Generation das Baccalauréat (Matur/Abi) haben? Statt zu fordern, dass alle durch die Uni gewunken werden, könnte man doch auch jene unterstützen, die es nicht geschafft haben. Wie kommt es, dass die Aktivisten der Pariser Unis mit den Lycées der Innenstadt hervorragend vernetzt sind, während man von den Schulen der Banlieue nichts mehr hört? Dazu die extreme Fixierung auf die nationale Politik. Wieso ist der französische Staat für alles zuständig? Welche Strategie könnte eine Wahl von Le Pen tatsächlich verhindern? Was kann man von den Demos in den Nachbarländern übernehmen? Ein anderes Land als Vorbild habe ich nie gehört, und die EU ist auch kein Thema.
 > 
 > Zuweilen fällt aber die Frage, ob der Protest nicht zum Selbstzweck geworden ist.
 
 ![Tür mit der Aufschrift "WC". Das Geschlechtssymbol wurde mit einem Zettel überklebt, der diverse Geschlechtssymbole, ein Anarcho-A und ACAB kombiniert. Ebenfalls darauf steht "Caca sur Bardella", und in zwei anderen Farben "9h 14/11", "01h 19/11".](assets/cacasurbardella.jpg)
-*Tür im besetzten Atrium. Einer der bekanntesten Slogans der Bewegung lautet "Caca sur Bardella", den Parteichef des Rassemblement National. In der Ecke die letzten Reinigungen.*
+*Tür im besetzten Atrium. Einer der bekanntesten Slogans der Bewegung lautet "Caca sur Bardella". Gemeint ist der Parteichef des Rassemblement National. In der Ecke die letzten Reinigungen.*
 
 Die zahlreichen Plakatwände auf dem Campus sind zur Hälfte beklebt mit Wahlkampf für La France Insoumise, weitere 25% werben für noch linkere Parteien. Den Rest füllen Events, die im September stattgefunden hätten. Auch wenn man mittlerweile wieder aufs Gelände darf, findet kein Präsenzunterricht statt, die Unibibliotheken bleiben geschlossen und alle kulturellen Anlässe sind ausgesetzt. Dafür bietet mir die Revolution Ersatz. Im besetzten Atrium ist die Bibliothek 24/7 geöffnet und Donnerstagabend findet ein Punk-Konzert statt.
 
@@ -87,6 +87,8 @@ Klassikfreunde aufgepasst: Welches Stück spielen sie hier?
 > - Verdi, _Nabucco_, "Flieg, Gedanke" (Gefangenenchor)
 > - Boito, _Mefistofele_, Prolog
 > - Fauré, _Les Djinns_ ("Die Dschinns")
+
+---
 
 Draussen in der Welt jagt derweil eine Schlagzeile die nächste. Die Ukraine zerstört nach 4 Jahren die Strassenbrücke auf die Krim. Die Riemann'sche Vermutung, das mit grossem Abstand prominenteste Problem der Mathematik, wird nach 167 Jahren mithilfe von Claude bewiesen, dessen Hersteller Anthropic am Donnerstag an die Börse geht. Gleichen Tags feiert GTA VI den grössten Entertainment-Release in der Geschichte des Universums. Eine Klimakonferenz endet ohne Abschlusserklärung. Am Freitag ist die Jugend wieder europaweit auf den Strassen. Sieht so die Endzeit aus?
 
