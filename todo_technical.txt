@@ -1,4 +1,4 @@
-Well-styled printouts
+(check) Well-styled printouts
 id attribute for headings
 apt caching and reworked gh actions/local build
 Start your own blog

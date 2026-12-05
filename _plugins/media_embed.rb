@@ -24,19 +24,19 @@ module MediaEmbed
   end
 
   def extract_attr(tag, name)
-    tag.match(/\b#{Regexp.escape(name)}=(["'])(.*?)\1/i)&.[](2)
+    value = tag.match(/\b#{Regexp.escape(name)}=(["'])(.*?)\1/i)&.[](2)
+    value && CGI.unescapeHTML(value)
   end
 
   def embed_tag(kind, url, alt, poster = nil)
-    fallback = alt && !alt.empty? ? %(<p>#{alt}</p>) : ""
+    label_attr = alt && !alt.empty? ? %( aria-label="#{CGI.escapeHTML(alt)}") : ""
 
     case kind
     when :video
       poster_attr = poster ? %( poster="#{poster}") : ""
-      label_attr = alt && !alt.empty? ? %( aria-label="#{CGI.escapeHTML(alt)}") : ""
       %(#{print_link(:video, url, poster, alt)}<video controls preload="none" playsinline#{poster_attr}#{label_attr} src="#{url}"></video>)
     when :audio
-      %(#{print_link(:audio, url, nil, alt)}<audio controls preload="metadata" src="#{url}">#{fallback}</audio>)
+      %(#{print_link(:audio, url, nil, alt)}<audio controls preload="metadata"#{label_attr} src="#{url}"></audio>)
     end
   end
 

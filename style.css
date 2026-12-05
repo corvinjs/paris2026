@@ -272,11 +272,23 @@ details:not(.toc) {
         }
     }
 
+    --details-indent: 1.2em;
+
+    /* content hugs its summary; the details itself separates from the flow */
+    > summary + *   { margin-block-start: 0; }
+    > :last-child   { margin-block-end: 0; }
+
     /* open state */
     &[open] {
         > summary::before { transform: rotate(45deg); }
         > summary::after { content: "Zuklappen"; }
-        > :not(summary) { margin-inline-start: 1.2em; }
+        > :not(summary) { margin-inline-start: var(--details-indent); }
+
+        @media screen {
+            margin-block-end: 1.25em;
+            /* hanging markers: list text shares the edge with paragraphs */
+            > :where(ul, ol) { padding-inline-start: 0; }
+        }
     }
 }
 
