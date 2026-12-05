@@ -1,7 +1,7 @@
 ---
 title: Punks und Restaurateure
 description: ...und eine Politik-Tirade
-image: favicon.ico
+image: assets/Nov-20.jpg
 layout: post
 permalink: /:short_month-:day:output_ext
 ---
