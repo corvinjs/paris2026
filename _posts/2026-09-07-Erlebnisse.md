@@ -1,5 +1,6 @@
 ---
 title: Erst kommt das Fressen
+subtitle: 7. - 13. September 2026
 layout: post
 permalink: /:short_month-:day:output_ext
 description: Erlebnisse in der ersten Studienwoche

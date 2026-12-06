@@ -1,5 +1,6 @@
 ---
 title: Punks und Restaurateure
+subtitle: 19. und 20. November 2026
 description: ...und eine Politik-Tirade
 image: assets/Nov-20.jpg
 layout: post
@@ -39,7 +40,7 @@ Gerade unter denjenigen Aktivisten, die schon vor den Protesten politisiert ware
 Höhere Renten als oberster Punkt? Ernsthaft? Anstatt zu thematisieren, ob der Schuldendruck in Frankreich nicht auch eine Generationenfrage ist, schmollt man lieber gemeinsam mit den Gewerkschaften, die 2023 übergangen wurden, als man eine Erhöhung des Rentenalters von 62 auf 64 Jahre beschloss.
 
 > [!details]+ Corvins Meinung, auf Leserwunsch
-> Jetzt wäre *die* Gelegenheit, einmal alles auszudiskutieren. Doch in den Vollversammlungen und Gruppenchats, auf den Insta-Posts und Pappschildern denkt man selten über die Zwischenprüfungen hinaus. Zielscheiben sind die Sorbonne-Präsidentin oder Macron, während echte Systemkritik gleich den ganzen Kapitalismus stürzen muss. Das brutale Vorgehen der Polizei wird zu Recht angekreidet und es fällt auf, dass keiner unserer Dozenten dunkelhäutig ist. Nach drei Monaten in Paris bin ich weit davon entfernt, die Fragen der Nation zu lösen, aber manche davon scheint man sich gar nicht erst zu stellen.
+> Jetzt wäre *die* Gelegenheit, einmal alles auszudiskutieren. Doch in den Vollversammlungen und Gruppenchats, auf den Insta-Posts und Pappschildern denkt man selten über die Zwischenprüfungen hinaus. Zielscheiben sind die Sorbonne-Präsidentin oder Macron, während echte Systemkritik gleich den ganzen Kapitalismus stürzen will. Das brutale Vorgehen der Polizei wird zu Recht angekreidet und es fällt auf, dass keiner unserer Dozenten dunkelhäutig ist. Nach drei Monaten in Paris bin ich weit davon entfernt, die Fragen der Nation zu lösen, aber manche davon scheint man sich gar nicht erst zu stellen.
 > 
 > Das gefürchtete Selektionssystem bedrückt die hiesigen Studenten spürbar, aber kann es überhaupt fair gestaltet werden, oder liegt seine Wurzel nicht vielmehr darin, dass 79% der Generation das Baccalauréat (Matur/Abi) haben? Statt zu fordern, dass alle durch die Uni gewunken werden, könnte man doch auch jene unterstützen, die es nicht geschafft haben. Wie kommt es, dass die Aktivisten der Pariser Unis mit den Lycées der Innenstadt hervorragend vernetzt sind, während man von den Schulen der Banlieue nichts mehr hört? Dazu die extreme Fixierung auf die nationale Politik. Wieso ist der französische Staat für alles zuständig? Welche Strategie könnte eine Wahl von Le Pen tatsächlich verhindern? Was kann man von den Demos in den Nachbarländern übernehmen? Ein anderes Land als Vorbild habe ich nie gehört, und die EU ist auch kein Thema.
 > 
@@ -58,9 +59,9 @@ Nacheinander treten vier Bands auf, die im Laufe des Abends graduell den Ton von
 ![Kameraschwenk über das Atrium, von der Essensausgabe mit Vorräten im Hintergrund über Protestslogans an den Wänden auf eine Band, die einen relaxten Rocksong spielt, mit knapp 40 Leuten im Publikum.](assets/lagerfeuer_zensiert.mp4)
 *Bei der ersten Gruppe kommt Lagerfeuerstimmung auf.*
 
-Zwischen zwei Liedern ruft jemand, die Küche suche noch vier Leute zum Abwaschen. Die Selbstorganisation läuft hier auf Whiteboards wie in einem Ferienlager, es gibt Putzpläne und eine Übersicht der Schlafsäle. Angeboten wird jede Kombination aus warm oder kalt, früh schlafen (also vor 0:30) oder nicht, gemischt oder ungemischt (keine Cis-Männer). Aber man darf sich nicht täuschen lassen von der offenen Tür ins bunte Atrium und der Ausgelassenheit der Aktivisten: Sie leben hier unter ständiger Angst, von der Polizei verdroschen zu werden oder von der Uni zu fliegen. Dazu der Druck, durchgehend die Glaubwürdigkeit zu wahren sowie die Sorge, der Kampf könnte vergeblich sein und die Bewegung ohne Zukunft. Gerade der ausgeprägte Humor macht es überhaupt erst erträglich.
+Zwischen zwei Liedern ruft jemand, die Küche suche noch vier Leute zum Abwaschen. Die Selbstorganisation läuft hier auf Whiteboards wie in einem Ferienlager, es gibt Putzpläne und eine Übersicht der Schlafsäle. Angeboten wird jede Kombination aus warm oder kalt, früh schlafen (also vor 0:30) oder nicht, gemischt oder ungemischt (keine Cis-Männer). Aber man darf sich nicht täuschen lassen von der offenen Tür ins bunte Atrium und der Ausgelassenheit der Aktivisten: Sie leben hier unter ständiger Angst, von der Polizei verdroschen zu werden oder von der Uni zu fliegen. Dazu kommt der Druck, durchgehend die Glaubwürdigkeit zu wahren, sowie die Sorge, der Kampf könnte vergeblich sein und die Bewegung ohne Zukunft. Gerade der ausgeprägte Humor macht es überhaupt erst erträglich.
 
-Weil jede Band nach dem Auftritt von der Bühne ins Publikum wechselt, wird der Moshpit immer wilder. Ich merke, dass ich nicht zur Szene gehöre, als ein Lied angekündigt wird mit "C'est hyper-hyper-connu"; es sei super-super-bekannt. Mir nicht[^1]. Ich stürze mich trotzdem ins Getümmel. Mit den Gästen teile ich die Freude an der Musik, gehöre aber doch nicht dazu, weil mich die Politik nicht betrifft.
+Weil jede Band nach dem Auftritt von der Bühne ins Publikum wechselt, wird der Moshpit immer wilder. Ich merke, dass ich nicht Teil der Szene bin, als ein Lied angekündigt wird mit "C'est hyper-hyper-connu"; es sei super-super-bekannt. Mir nicht[^1]. Ich stürze mich trotzdem ins Getümmel. Mit den Gästen teile ich die Freude an der Musik, gehöre aber doch nicht dazu, weil mich die Politik nicht betrifft.
 
 ![Instrumentales Interlude](assets/instrumental.m4a)
 *Das einzige instrumentale Stück bildet einen kleinen Höhepunkt.*

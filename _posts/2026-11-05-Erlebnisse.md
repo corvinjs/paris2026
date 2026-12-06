@@ -1,5 +1,6 @@
 ---
 title: On est là !
+subtitle: 5. November 2026
 layout: post
 permalink: /:short_month-:day:output_ext
 description: Ich war an der Demo.

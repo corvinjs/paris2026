@@ -1,5 +1,6 @@
 ---
 title: Eine kurze Fahrradtour
+subtitle: 27. August 2026
 layout: post
 permalink: /:short_month-:day:output_ext
 description: "Corvins Paris-Austausch: Woche 0"

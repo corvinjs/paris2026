@@ -1,5 +1,6 @@
 ---
 title: Couscous & Ultraschall
+subtitle: 5. September 2026
 layout: post
 permalink: /:short_month-:day:output_ext
 description: Ein Samstag, aber ohne Hausaufgaben :)

@@ -1,5 +1,6 @@
 ---
 title: La fac! La fac! La fac, elle est à qui?
+subtitle: 2. November 2026
 layout: post
 permalink: /:short_month-:day:output_ext
 image: assets/nov-02.jpg

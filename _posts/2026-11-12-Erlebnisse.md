@@ -1,5 +1,6 @@
 ---
 title: Ténèbres droit devant donc essayez gauche
+subtitle: 2. - 12. November 2026
 description: Auch der friedlichste Demonstrant muss manchmal zur Vorlesung gehen
 image: assets/nov-12.jpg
 layout: post

@@ -1,5 +1,6 @@
 ---
 title: Bohrinseln & Backrooms
+subtitle: 31. August 2026
 layout: post
 permalink: /:short_month-:day:output_ext
 image: assets/aug-31-1200-fr.jpg
