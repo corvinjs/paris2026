@@ -32,6 +32,7 @@
       <hr>
       <i>Aktueller Post</i>
       <h1>{{ site.posts.first.title }}</h1>
+      {% if site.posts.first.subtitle %}<p class="subtitle">{{ site.posts.first.subtitle }}</p>{% endif %}
       <section>
         {{ site.posts.first.content }}
       </section>
