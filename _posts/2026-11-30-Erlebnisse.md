@@ -6,7 +6,7 @@ image: assets/nov-30.jpg
 layout: post
 permalink: /:short_month-:day:output_ext
 ---
-Bevor der Blog restlos zum [revolutionären Newsticker](Nov-23.html) wird, möchten wir auch einmal innehalten, und die Schönheiten des unfassbaren Paris würdigen. Am Montagnachmittag habe ich frei und möchte den Riesenkalmar besuchen, von dem sie [an der Université Populaire erzählt haben](Nov-12.html).
+Bevor der Blog restlos zum [revolutionären Newsticker](Nov-23.html) wird, möchten wir auch einmal innehalten und die Schönheiten des unfassbaren Paris würdigen. Am Montagnachmittag habe ich frei und möchte den Riesenkalmar besuchen, von dem sie [an der Université Populaire erzählt haben](Nov-12.html).
 
 Man findet ihn in einem Museum am Rand des *Jardin des Plantes*, einem botanischen Garten, der direkt angrenzt an den Jussieu-Campus, wo ich studiere. Anders als der Name vermuten lässt, feiert der Jardin des Plantes in Wahrheit den Menschen und seine Fähigkeit, den Wildwuchs in Glaskästen zu stecken, in einem Raster anzuordnen, jedem Strauch eine Namenstafel zuzuweisen und sich selbst in die Mitte zu setzen.
 
@@ -58,11 +58,11 @@ Egal wie wohlwollend alles formuliert ist, weiss man nun, dass Professoren und D
 Einige Departemente und Profs haben sich über die Weisung der Fakultät hinweggesetzt, keine Prüfungen bis zum Tag nach der CFVU abzuhalten. Im Aktivisten-Chat, in den mich der Empfang am Atrium reingelassen hat, kursiert bald ein Formular, über das man die Sabotage einer regelwidrigen Prüfung beantragen kann.
 
 ![Screenshot eines französischen Online-Formulars "sabotages exams" mit dem Ziel, nicht von der CFVU validierte Prüfungen zu verhindern. Felder für Datum, Uhrzeit und Ort der Prüfung, eine Ja/Nein-Frage "polytech?", ein Bemerkungsfeld, eine "Ich bin kein Bot (Kollaborateur)"-Checkbox und der Knopf "Soumettre".](assets/sabotage-form-2026-11-26.png)
-*Übersetzung: "Sabotage von Prüfungen. Ziel: Nicht von der CFVU validierte Prüfungen verhindern. Das Team findet euch nur, wenn ihr das Zimmer korrekt eintragt :)"*
+*Übersetzung: "Sabotage von Prüfungen. Ziel: Nicht von der CFVU validierte Prüfungen verhindern. Das Team findet euch nur, wenn ihr das Zimmer korrekt angebt :)"*
 
 Tatsächlich werden etwa ein Dutzend Prüfungen eingetragen. Wie man die Sabotage bewerkstelligt, bleibt ein Experiment. Lärm machen? Streik der Prüfungsaufsicht? Den Raum mit Leuten füllen? Prüfungsbögen stehlen? Tür blockieren? <!-- Jemand schreibt, man solle doch Joints rauchen, bis die Prüflinge high werden. -->
 
-Hier einige Meldungen aus dem Chat, aus den folgenden Tagen:
+Hier einige Chatnachrichten aus den folgenden Tagen:
 
 > LEUTE NIEMAND IST DA, DEN TEST IM 44-45 Zimmer 103 ZU SABOTIEREN, ICH WERD VERRÜCKT[^1]
 
@@ -90,13 +90,13 @@ Die Departementsvorsteher veröffentlichen eine Stellungnahme, man würde die Zi
 
 > Wieso sollen wir uns opfern? Weil das 100 Leute entschieden haben?
 
-Tatsächlich argumentiert jedoch fast nur eine Person gegen die Bewegung an. Viele sympathisieren mit der Bewegung und halten dagegen. Als diese Person behauptet, andere würden sich schlicht nicht trauen, heisst es:
+Tatsächlich argumentiert jedoch fast nur eine Person gegen die Bewegung an. Viele sympathisieren mit der Mobilisierung und halten dagegen. Als diese Person behauptet, andere würden sich schlicht nicht trauen, heisst es:
 
 > Sie haben Angst, sich zu äussern, weil sie wissen, dass ihre Ansichten abscheulich und egoistisch sind.
 
 Das "Lasst mich meine Note schreiben"-Argument ist in der Tat egoistisch, man muss aber auch festhalten, dass die (sehr leisen) Kritiker der Bewegung zuweilen gemobbt werden.
 
-Zuweilen wird auch die Legitimität der Assemblées Générales in Frage gestellt. Die AGs selber sind jedoch fair und offen für alle, für mich ein [Gänsehaut-Moment direkter Demokratie](Nov-02.html). Zu kritisieren bleibt die chaotische Terminplanung und die geringe Teilnehmerzahl (500 von 20000 Studenten). Obige Person vibecoded eine Online-Abstimmung, die es jedoch technisch erlaubt, die Resultate zu manipulieren und noch weniger repräsentativ bleibt als die AGs.
+Manchmal wird auch die Legitimität der Assemblées Générales in Frage gestellt. Die AGs selbst sind jedoch fair und offen für alle, für mich ein [Gänsehaut-Moment direkter Demokratie](Nov-02.html). Zu kritisieren bleibt die chaotische Terminplanung und die geringe Teilnehmerzahl (500 von 20000 Studenten). Obige Person vibecoded eine Online-Abstimmung, die es jedoch technisch erlaubt, die Resultate zu manipulieren und noch weniger repräsentativ bleibt als die AGs.
 
 ---
 
@@ -108,7 +108,7 @@ Am Dienstag blockieren Schüler mit Müllcontainern die Kreuzung Jaurès. Ich ko
 ![Die Kreuzung unter der Hochbahn: Polizisten in Kampfmontur räumen grüne Müllcontainer von der Strasse, in der Mitte steht ein orangefarbenes Kehrfahrzeug, im Hintergrund Passanten vor Cafés.](assets/20261201_111310.jpg)
 *Eine Minute später rollt der Verkehr wieder.*
 
-Während man an unserem Campus unschlüssig ist, wie auf die CFVU zu reagieren ist, sind zwei Pariser Gymnasien wieder im Streik, was einen [heftigen Polizeieinsatz](https://www.lemonde.fr/campus/article/2026/12/02/mobilisations-lyceennes-des-parents-d-eleves-et-professeurs-denoncent-des-violences-policieres-devant-les-lycees-helene-boucher-et-honore-de-balzac-a-paris_6817550_4401467.html) auslöst. Im Aktivisten-Chat berichtet jemand, es habe einen Knochenbruch, und eine ausgekugelte Schulter gegeben, jemand sei nach Pfefferspray mit dem Krankenwagen abtransportiert worden.
+Während man an unserem Campus unschlüssig ist, wie auf die CFVU zu reagieren ist, sind zwei Pariser Gymnasien wieder im Streik, was einen [heftigen Polizeieinsatz](https://www.lemonde.fr/campus/article/2026/12/02/mobilisations-lyceennes-des-parents-d-eleves-et-professeurs-denoncent-des-violences-policieres-devant-les-lycees-helene-boucher-et-honore-de-balzac-a-paris_6817550_4401467.html) auslöst. Im Aktivisten-Chat berichtet jemand, es habe einen Knochenbruch und eine ausgekugelte Schulter gegeben, jemand sei nach Pfefferspray mit dem Krankenwagen abtransportiert worden.
 
 Unser Campus ist am Mittwoch ebenfalls blockiert. Am Vorabend war noch unklar, ob man überhaupt 15 Leute dafür zusammenbekommt. Am Donnerstag steht ein massives Polizeiaufgebot vor dem blockierten Campus, und um 21:20 wird bekannt, dass man am nächsten Tag nicht mehr blockieren will.
 
