@@ -1,12 +1,12 @@
 ---
 title: Lasst sie doch ihre Tests schreiben...
 description: Stumme Bestien und laute Debatten
-subtitle: 30. November - 4. Dezember 2026
+subtitle: 30. November - 5. Dezember 2026
 image: assets/nov-30.jpg
 layout: post
 permalink: /:short_month-:day:output_ext
 ---
-Bevor der Blog restlos zum [revolutionären Newsletter](Nov-23.html) wird, möchten wir auch einmal innehalten, und die Schönheiten des unfassbaren Paris würdigen. Am Montag in der Folgewoche habe ich den Nachmittag frei und möchte den Riesenkalmar besuchen, von dem sie [an der Université Populaire erzählt haben](Nov-12.html).
+Bevor der Blog restlos zum [revolutionären Newsticker](Nov-23.html) wird, möchten wir auch einmal innehalten, und die Schönheiten des unfassbaren Paris würdigen. Am Montagnachmittag habe ich frei und möchte den Riesenkalmar besuchen, von dem sie [an der Université Populaire erzählt haben](Nov-12.html).
 
 Man findet ihn in einem Museum am Rand des *Jardin des Plantes*, einem botanischen Garten, der direkt angrenzt an den Jussieu-Campus, wo ich studiere. Anders als der Name vermuten lässt, feiert der Jardin des Plantes in Wahrheit den Menschen und seine Fähigkeit, den Wildwuchs in Glaskästen zu stecken, in einem Raster anzuordnen, jedem Strauch eine Namenstafel zuzuweisen und sich selbst in die Mitte zu setzen.
 
@@ -40,7 +40,7 @@ Auf dem Weg von der Arena komme ich vorbei am Hauptgebäude der Sorbonne Univers
 ![Video: Eine kleine Gruppe Protestierender steht tanzend und rufend vor der Fassade der Sorbonne, umringt von Polizisten und mehreren Polizeibussen; der Verkehr übertönt die Parolen.](assets/20261130_155724.mp4)
 *Finde 6 Polizeibusse.*
 
-Eine kleine Schar von unter zwanzig Protestierenden hat sich unter der übermächtigen Fassade versammelt. Vor ihnen haben sich Polizisten bedrohlich aufgebaut, die sich in Schichten die Beine in den Bauch stehen, während die Demonstranten tanzen, um sich warm zu halten, und mit zwei Megaphonen Parolen nach oben rufen, die der Verkehr übertönt.
+Eine kleine Schar von Protestierenden hat sich unter der übermächtigen Fassade versammelt. Vor ihnen haben sich Polizisten bedrohlich aufgebaut, die sich in Schichten die Beine in den Bauch stehen, während die Demonstranten tanzen, um sich warm zu halten, und mit zwei Megaphonen Parolen nach oben rufen, die der Verkehr übertönt.
 
 Die CFVU [schreibt fest](assets/CFVU_Délibération_no27-2026.pdf), was im Physikdepartement bereits galt: Dass nur die beste Note zählt. Für meine Kurse heisst das, dass die Abschlussprüfungen in zwei Teile gespalten werden, von denen der bessere direkt die Endnote bildet. Tests aus den ersten Semesterwochen wirken nur verbessernd. Eine 10 améliorable ist somit vom Tisch.
 
@@ -48,14 +48,14 @@ Die CFVU [schreibt fest](assets/CFVU_Délibération_no27-2026.pdf), was im Physi
 > Auf der französischen Notenskala von 0-20 ist zehn die Mindestnote, um zu bestehen. Eine "verbesserbare 10" bedeutet also, dass alle bestehen, und wer bei der Prüfung besser abschneidet, darf seine Note behalten. Über alle Pariser Unis ist diese "10 améliorable" nun die unmittelbarste Forderung, ohne einen Plan&nbsp;B. Sie gilt als illegal; die CFVU beruft sich auf ein Pariser Gerichtsurteil von 2020 gegen Mindestnoten.
 > 
 > Dass man dieses Semester am liebsten gar keine Prüfungen hätte, wird im Aktivisten-Chat zuweilen mit diesem Meme ironisiert:
-> ![Meme: Standbild aus einem Video mit zwei Vermummten in einem Fahrzeug, darunter der Untertitel "Exams are haram, only Allah can test us".](assets/allah-can-test-us.jpg)
+> ![Meme: Standbild aus einem Video mit zwei Vermummten in einem Fahrzeug, im Fenster ein nahöstliches Gebäude, darunter der Untertitel "Exams are haram, only Allah can test us".](assets/allah-can-test-us.jpg)
 > *Übersetzung: Klausuren sind haram, nur Allah kann uns prüfen.*
 
-Egal wie wohlwollend alles formuliert ist, weiss man nun, dass Professoren und Departemente freie Hand haben, wie schwer sie die Prüfungen tatsächlich machen werden. Die Stimmenzahlen an der CFVU (15:24) lassen sich so deuten, dass die linken Studentenvertreter und die Dozentengewerkschaft dagegen gestimmt haben, während der Plan gutgeheissen wurde von den anderen Studentenvertretern (die gibt es auch), Dozenten, Personal, Verwaltung und Externen.
+Egal wie wohlwollend alles formuliert ist, weiss man nun, dass Professoren und Departemente freie Hand haben, wie schwer sie die Prüfungen tatsächlich machen werden. Die Stimmenzahlen an der CFVU (24:15 dafür) lassen sich so interpretieren, dass die linken Studentenvertreter und die Dozentengewerkschaft dagegen gestimmt haben, während der Plan gutgeheissen wurde von den anderen Studentenvertretern (die gibt es auch), Dozenten, Personal, Verwaltung und Externen.
 
 ---
 
-Einige Departemente und Profs haben sich über die Weisung der Fakultät hinweggesetzt, keine Prüfungen bis zum Tag nach der CFVU abzuhalten. Im Aktivisten-Chat, in den ich mittels lieb fragen reingekommen bin, kursiert bald ein Formular, über das man die Sabotage einer regelwidrigen Prüfung beantragen kann.
+Einige Departemente und Profs haben sich über die Weisung der Fakultät hinweggesetzt, keine Prüfungen bis zum Tag nach der CFVU abzuhalten. Im Aktivisten-Chat, in den mich der Empfang am Atrium reingelassen hat, kursiert bald ein Formular, über das man die Sabotage einer regelwidrigen Prüfung beantragen kann.
 
 ![Screenshot eines französischen Online-Formulars "sabotages exams" mit dem Ziel, nicht von der CFVU validierte Prüfungen zu verhindern. Felder für Datum, Uhrzeit und Ort der Prüfung, eine Ja/Nein-Frage "polytech?", ein Bemerkungsfeld, eine "Ich bin kein Bot (Kollaborateur)"-Checkbox und der Knopf "Soumettre".](assets/sabotage-form-2026-11-26.png)
 *Übersetzung: "Sabotage von Prüfungen. Ziel: Nicht von der CFVU validierte Prüfungen verhindern. Das Team findet euch nur, wenn ihr das Zimmer korrekt eintragt :)"*
@@ -66,7 +66,7 @@ Hier einige Meldungen aus dem Chat, aus den folgenden Tagen:
 
 > LEUTE NIEMAND IST DA, DEN TEST IM 44-45 Zimmer 103 ZU SABOTIEREN, ICH WERD VERRÜCKT[^1]
 
-> die Studenten haben gesagt, dass sie die Prüfung haben wollen, sorry
+> die Schüler drinnen haben gesagt, dass sie die Prüfung haben wollen, sorry
 
 > Ich bin alleine dort, die Leute sind schon drinnen; ich weiss nicht was machen, ausser den Irren zu spielen
 
@@ -74,11 +74,14 @@ Hier einige Meldungen aus dem Chat, aus den folgenden Tagen:
 
 > ich versteh nicht, wieso von allen Leuten, die an der AG waren, es immer die gleichen drei Trottel sein müssen, die sich den Arsch aufreissen, um die Prüfungen zu sabotieren
 
+> [...] Wir sind 1000 in der Gruppe, 5 vor den Zimmern. Ich hab auch Kurse und kann nicht jedermanns Prüfung auflösen. [...]
+> Wir haben auch ein GRÖSSERES Ziel als die verdammte 10 améliorable, die Tests sind ein nerf, aber vergesst das nicht
+
 Ein Fazit, ob die Sabotage funktioniert, finde ich nicht.
 
 ---
 
-Die Departementsvorsteher veröffentlichen eine Erklärung, man würde die Ziele der Bewegung unterstützen, den Prüfungsplan nicht mehr ändern, und wegen der Störungen ausgefallene Prüfungen würden nicht nachgeholt. In der Erasmus-Bubble hat niemand starke Meinungen zu den Protesten; die Planung des nächsten Semesters ist ihnen wichtiger. Im Physik-Jahrgangschat kommt es hingegen immer wieder zu Diskussionen.
+Die Departementsvorsteher veröffentlichen eine Stellungnahme, man würde die Ziele der Bewegung unterstützen, den Prüfungsplan nicht mehr ändern, und wegen der Störungen ausgefallene Prüfungen würden nicht nachgeholt. In der Erasmus-Bubble hat niemand starke Meinungen zu den Protesten; die Planung des nächsten Semesters ist ihnen wichtiger. Im Physik-Jahrgangschat kommt es hingegen immer wieder zu Diskussionen.
 
 > Ich finde das schrecklich, lasst die Leute doch in Ruhe zu ihrer Prüfung gehen. Manche haben nur eine einzige Chance, manche stehen unter Stress, manche wollen nicht durch Absperrungen hindurch zur Prüfung gehen, und manche wollen hervorragende Noten erzielen.
 > Ich finde nicht, dass das Chaos, das manche bei diesen Prüfungen verursachen, die Ziele anderer zunichte machen sollte...
@@ -91,7 +94,9 @@ Tatsächlich argumentiert jedoch fast nur eine Person gegen die Bewegung an. Vie
 
 > Sie haben Angst, sich zu äussern, weil sie wissen, dass ihre Ansichten abscheulich und egoistisch sind.
 
-Das "Lasst mich meine Note schreiben"-Argument ist in der Tat egoistisch, man muss aber auch festhalten, dass die (sehr leisen) Kritiker der Bewegung zuweilen gemobbt werden. Zuweilen wird auch die Legitimität der Assemblées Générales in Frage gestellt. Die AGs selber sind jedoch fair und offen für alle, für mich ein Gänsehaut-Moment direkter Demokratie. Zu kritisieren bleibt die chaotische Terminplanung und die geringe Teilnehmerzahl (500 von 20000 Studenten). Obige Person vibecoded eine Online-Abstimmung, die es jedoch technisch erlaubt, die Resultate zu manipulieren und noch weniger repräsentativ bleibt als die AGs.
+Das "Lasst mich meine Note schreiben"-Argument ist in der Tat egoistisch, man muss aber auch festhalten, dass die (sehr leisen) Kritiker der Bewegung zuweilen gemobbt werden.
+
+Zuweilen wird auch die Legitimität der Assemblées Générales in Frage gestellt. Die AGs selber sind jedoch fair und offen für alle, für mich ein [Gänsehaut-Moment direkter Demokratie](Nov-02.html). Zu kritisieren bleibt die chaotische Terminplanung und die geringe Teilnehmerzahl (500 von 20000 Studenten). Obige Person vibecoded eine Online-Abstimmung, die es jedoch technisch erlaubt, die Resultate zu manipulieren und noch weniger repräsentativ bleibt als die AGs.
 
 ---
 
