@@ -164,6 +164,6 @@ Stand vier Tage später besteht die Besetzung noch. Die Unileitung hat den Campu
 
 [^4]: Wikipedia: [Massaker von Paris](https://de.wikipedia.org/wiki/Massaker_von_Paris)
 
-[^5]: *Obligation de quitter le territoire français*; Ausschaffung. Bei der Versammlung hat mir die Erwähnung Angst gemacht, später habe ich aber herausgefunden, dass ich als EU-Bürger sicher bin und mich somit auch mal an einer Demo festnehmen lassen kann.
+[^5]: *Obligation de quitter le territoire français*; Ausschaffung. Bei der Versammlung hat mir die Erwähnung Angst gemacht, später habe ich aber herausgefunden, dass ich als EU-Bürger nicht exponiert bin.
 
 [^6]: Der geplante CPE war ein Ersteinstellungsvertrag aller unter-26-jährigen, der Firmen erlaubt hätte, zwei Jahre lang ohne Begründung zu kündigen. Die Proteste konnten ihn abwenden.

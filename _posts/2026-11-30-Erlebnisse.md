@@ -30,7 +30,7 @@ Am Rand des *Jardin des Plantes* liegt das Labor, wo die Radioaktivität entdeck
 ![Im Vordergrund die Wirbelsäule und Rippen eines Walskeletts. Dahinter auf einer Galerie lange Holztische mit Leselampen, an denen einzelne Personen sitzen und lernen.](assets/lernplatz.jpg)
 *Ein neuer Lernplatz?*
 
-Die Tage wurmt mich das Gefühl, den Aufenthalt nicht voll zu nutzen. Unter jedem Stein versteckt sich so immens viel [Geschichte](https://www.youtube.com/watch?v=5XlkPabjtwg&t=1203). Irgendwo in dieser endlosen Stadt finden die aufregendsten Events statt, doch an den meisten Wochenenden verlasse ich meine Wohnung nur zum Einkaufen.
+Die Tage wurmt mich das Gefühl, den Aufenthalt nicht voll zu nutzen. Unter jedem Stein versteckt sich so immens viel [Geschichte](https://www.youtube.com/watch?v=5XlkPabjtwg&t=1203). Irgendwo in dieser endlosen Stadt finden die aufregendsten Events statt, doch an manchen Wochenenden verlasse ich meine Wohnung nur zum Einkaufen.
 
 ![Das Innere der Arènes de Lutèce: Eine sandige Fläche, umgeben von Steinmauern und ansteigenden Stufenreihen, auf der ein Mann spaziert und ein Kind Fussball jongliert. Dahinter Bäume und Pariser Wohnhäuser.](assets/20261130_154800.jpg)
 *Fünf Minuten nach Verlassen der Ausstellung lande ich auf der Suche nach einer Abkürzung im [römischen Amphitheater von Paris](https://de.wikipedia.org/wiki/Arena_von_Lutetia), ebenfalls 200 Meter von der Uni entfernt.*
@@ -81,7 +81,7 @@ Ein Fazit, ob die Sabotage funktioniert, finde ich nicht.
 
 ---
 
-Die Departementsvorsteher veröffentlichen eine Stellungnahme, man würde die Ziele der Bewegung unterstützen, den Prüfungsplan nicht mehr ändern, und wegen der Störungen ausgefallene Prüfungen würden nicht nachgeholt. In der Erasmus-Bubble hat niemand starke Meinungen zu den Protesten; die Planung des nächsten Semesters ist ihnen wichtiger. Im Physik-Jahrgangschat kommt es hingegen immer wieder zu Diskussionen.
+Die Departementsvorsteher veröffentlichen eine Stellungnahme, man würde die Ziele der Bewegung unterstützen, den Prüfungsplan nicht mehr ändern, und wegen der Störungen ausgefallene Prüfungen würden nicht nachgeholt. Von meinen Erasmus-Freunden hat niemand starke Meinungen zu den Protesten; die meisten setzen sich gerade mit der Planung des nächsten Semesters auseinander. Im Physik-Jahrgangschat kommt es hingegen immer wieder zu Diskussionen.
 
 > Ich finde das schrecklich, lasst die Leute doch in Ruhe zu ihrer Prüfung gehen. Manche haben nur eine einzige Chance, manche stehen unter Stress, manche wollen nicht durch Absperrungen hindurch zur Prüfung gehen, und manche wollen hervorragende Noten erzielen.
 > Ich finde nicht, dass das Chaos, das manche bei diesen Prüfungen verursachen, die Ziele anderer zunichte machen sollte...
@@ -90,13 +90,13 @@ Die Departementsvorsteher veröffentlichen eine Stellungnahme, man würde die Zi
 
 > Wieso sollen wir uns opfern? Weil das 100 Leute entschieden haben?
 
-Tatsächlich argumentiert jedoch fast nur eine Person gegen die Bewegung an. Viele sympathisieren mit der Mobilisierung und halten dagegen. Als diese Person behauptet, andere würden sich schlicht nicht trauen, heisst es:
+Tatsächlich argumentiert dort jedoch fast immer die gleiche Person gegen die Bewegung an. Viele sympathisieren mit der Mobilisierung und halten dagegen. Als diese Person behauptet, andere würden sich schlicht nicht trauen, heisst es:
 
 > Sie haben Angst, sich zu äussern, weil sie wissen, dass ihre Ansichten abscheulich und egoistisch sind.
 
-Das "Lasst mich meine Note schreiben"-Argument ist in der Tat egoistisch, man muss aber auch festhalten, dass die (sehr leisen) Kritiker der Bewegung zuweilen gemobbt werden.
+Das "Lasst mich meine Note schreiben"-Argument sehe ich auch als egoistisch. Gleichzeitig muss man festhalten, dass die (sehr leisen) Kritiker der Bewegung zuweilen gemobbt werden.
 
-Manchmal wird auch die Legitimität der Assemblées Générales in Frage gestellt. Die AGs selbst sind jedoch fair und offen für alle, für mich ein [Gänsehaut-Moment direkter Demokratie](Nov-02.html). Zu kritisieren bleibt die chaotische Terminplanung und die geringe Teilnehmerzahl (500 von 20000 Studenten). Obige Person vibecoded eine Online-Abstimmung, die es jedoch technisch erlaubt, die Resultate zu manipulieren und noch weniger repräsentativ bleibt als die AGs.
+Manchmal wird auch die Legitimität der Assemblées Générales in Frage gestellt. Die AGs selbst sind jedoch fair und offen für alle, für mich ein [Gänsehaut-Moment direkter Demokratie](Nov-02.html). Zu kritisieren bleibt die chaotische Terminplanung und die geringe Teilnehmerzahl (500 von 20000 Studenten). Obige Person vibecoded eine Online-Abstimmung, die jedoch Sicherheitsmängel aufweist und noch weniger repräsentativ bleibt als die AGs.
 
 ---
 
@@ -114,7 +114,7 @@ Unser Campus ist am Mittwoch ebenfalls blockiert. Am Vorabend war noch unklar, o
 
 ---
 
-Und somit kann ich am Freitag doch noch ein Laborpraktikum machen. Auf dem Plan steht heute Geschwindigkeitsmessung mittels Laser. Der Versuch ist sehr intuitiv und damit ein ausgezeichneter Einstieg für mich Optik-Noob. Zunächst finden wir heraus, dass der Laser nicht kaputtgeht, wenn man negative Spannung anlegt, und harmlos scheint, solange man ihn nur indirekt anguckt. Die Schutzbrillenetuis am Eingang sind nur Deko.
+Und somit kann ich am Freitag doch noch ein Laborpraktikum machen. Auf dem Plan steht heute Geschwindigkeitsmessung mittels Laser. Der Versuch ist sehr intuitiv und damit ein ausgezeichneter Einstieg für mich Optik-Noob. Zunächst finden wir heraus, dass der Laser doch nicht kaputtgegangen ist, als wir negative Spannung anlegt haben, sondern bloss ein Kabel defekt war.
 
 ![Ein ausgedrucktes Blatt mit Totenkopf im Warndreieck und der Aufschrift "Ne pas tenter d'ouvrir cette fenêtre, risque de décrochage…" an einem Fensterrahmen. Darunter ein schwarzes, längliches Metallgerät, ein Funktionsgenerator und Kabel.](assets/grusligesschild.jpg)
 *Das Totenkopfschild warnt davor, dass das Fenster beim Öffnen herausfallen könnte. Frage an die Physiker: Weiss wer, was das schwarze Gerät sein könnte?*

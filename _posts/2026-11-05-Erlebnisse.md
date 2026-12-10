@@ -68,7 +68,7 @@ Dann kommen die Bullen. Neben mir ruft jemand: *Avancez! Avancez!* Hastig ström
 
 Am vorderen Ende der Kreuzung kommt es zu einem Scharmützel mit der Polizei, sie setzen Tränengas ein, ein Feuerwerkskörper explodiert am Boden. Die Polizisten geben Raum und von hinten schliesst der Demonstrationszug auf.
 
-Eine Gruppe rechts von mir schwenkt Hammer-und-Sichel-Fahnen. Die Jugendlichen tragen Atemschutzmasken und Taucherbrillen. Mut macht eine Blaskappelle, die nun die Gesänge begleitet, während wir in die Tränengaswolke marschieren.
+Eine Gruppe rechts von mir schwenkt Hammer-und-Sichel-Fahnen. Die Jugendlichen tragen Atemschutzmasken und Taucherbrillen. Mut macht eine Blaskapelle, die nun die Gesänge begleitet, während wir in die Tränengaswolke marschieren.
 
 ![Musiker mit Instrumentenkoffern laufen im Demonstrationszug einen Boulevard entlang, vorne hängt Tränengasnebel zwischen den Bäumen. Danach ziehen Vermummte mit Atemschutzmasken und roten Fahnen vorbei.](assets/blasmusik.mp4)
 *Normalster Donnerstagnachmittag in Paris.*
@@ -89,6 +89,6 @@ Die Demonstration zieht nun im Kreis um die Mitte des Platzes, den die Polizei b
 *Dieses Kunstwerk musste noch in den Post.*
 
 [^1]: 
-    <p>"Wir alle sind Kinder aus Gaza" wird anschliessend an "Siamo tutti antifascisti" im gleichen Rythmus skandiert</p>
+    <p>"Wir alle sind Kinder aus Gaza" wird anschliessend an "Siamo tutti antifascisti" im gleichen Rhythmus skandiert</p>
     <p>Permanente Revolution (Marxismus), <a href="https://de.wikipedia.org/wiki/Permanente_Revolution">Wikipedia</a></p>
     <p>démission = Rücktritt</p>
