@@ -203,6 +203,10 @@ nav .nav-icon:hover {
     padding-left: 7px;
 }
 
+.toc a.current {
+    color: var(--color-font);
+}
+
 #desktop-toc {
     display: none;
 }

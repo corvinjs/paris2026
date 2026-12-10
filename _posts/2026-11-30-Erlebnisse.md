@@ -114,7 +114,7 @@ Unser Campus ist am Mittwoch ebenfalls blockiert. Am Vorabend war noch unklar, o
 
 ---
 
-Und somit kann ich am Freitag doch noch ein Laborpraktikum machen. Auf dem Plan steht heute Geschwindigkeitsmessung mittels Laser. Der Versuch ist sehr intuitiv und damit ein ausgezeichneter Einstieg für mich Optik-Noob. Zunächst finden wir heraus, dass der Laser doch nicht kaputtgegangen ist, als wir negative Spannung anlegt haben, sondern bloss ein Kabel defekt war.
+Und somit kann ich am Freitag doch noch ein Laborpraktikum machen. Auf dem Plan steht heute Geschwindigkeitsmessung mittels Laser. Der Versuch ist sehr intuitiv und damit ein ausgezeichneter Einstieg für mich Optik-Noob. Zunächst finden wir heraus, dass der Laser doch nicht kaputtgegangen ist, als wir negative Spannung angelegt haben, sondern bloss ein Kabel defekt war.
 
 ![Ein ausgedrucktes Blatt mit Totenkopf im Warndreieck und der Aufschrift "Ne pas tenter d'ouvrir cette fenêtre, risque de décrochage…" an einem Fensterrahmen. Darunter ein schwarzes, längliches Metallgerät, ein Funktionsgenerator und Kabel.](assets/grusligesschild.jpg)
 *Das Totenkopfschild warnt davor, dass das Fenster beim Öffnen herausfallen könnte. Frage an die Physiker: Weiss wer, was das schwarze Gerät sein könnte?*
